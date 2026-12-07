@@ -1,0 +1,12 @@
+[
+    {
+        "title": "Harry Potter",
+        "author": "J.K.Rowling",
+        "read": false
+    },
+    {
+        "title": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "read": true
+    }
+]
